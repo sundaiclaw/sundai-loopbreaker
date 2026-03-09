@@ -1,0 +1,12 @@
+{
+  "name": "sundai-loopbreaker",
+  "version": "1.0.0",
+  "description": "AI stop/retry/escalate decision helper for looping agent runs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
